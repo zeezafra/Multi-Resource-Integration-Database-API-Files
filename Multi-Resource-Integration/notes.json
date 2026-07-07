@@ -1,0 +1,14 @@
+{
+  "notes": [
+    {
+      "id": 1,
+      "title": "Welcome",
+      "body": "This file was auto-created by MultiResourceDemo."
+    },
+    {
+      "id": 2,
+      "title": "Tip",
+      "body": "Edit notes.json directly and re-fetch this resource to see changes."
+    }
+  ]
+}
